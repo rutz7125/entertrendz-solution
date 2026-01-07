@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enertrendz Solutions - Compressor Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+            color: #334155; /* Dark slate gray text */
+        }
+        .section-padding {
+            padding: 4rem 1rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 6rem 2rem;
+            }
+        }
+        .gradient-bg {
+            background: linear-gradient(to right, #1e3a8a, #1d4ed8); /* Dark blue to medium blue */
+        }
+        .btn-primary {
+            @apply bg-blue-600 text-white px-6 py-3 rounded-lg shadow-lg hover:bg-blue-700 transition duration-300 ease-in-out font-semibold;
+        }
+        .btn-secondary {
+            @apply bg-white text-blue-600 border border-blue-600 px-6 py-3 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 ease-in-out font-semibold;
+        }
+        .card {
+            @apply bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300 ease-in-out border border-gray-100;
+        }
+        .nav-link {
+            @apply text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-200 ease-in-out;
+        }
+        .nav-link.active {
+            @apply text-blue-600 font-semibold;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm fixed w-full z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Brand Name -->
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://placehold.co/40x40/1e3a8a/ffffff?text=EZ" alt="Enertrendz Logo" class="rounded-full">
+                <span class="text-2xl font-bold text-blue-800">Enertrendz Solutions</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-4">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#contact" class="nav-link">Contact Us</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-md p-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md py-2">
+            <a href="#home" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home</a>
+            <a href="#about" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">About Us</a>
+            <a href="#services" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Services</a>
+            <a href="#products" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Products</a>
+            <a href="#contact" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Contact Us</a>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section id="home" class="gradient-bg text-white text-center section-padding flex items-center justify-center min-h-[70vh]">
+            <div class="max-w-4xl mx-auto px-4">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 drop-shadow-md">
+                    Your Trusted Partner for <br class="hidden sm:inline">Advanced Compressor Solutions
+                </h1>
+                <p class="text-lg sm:text-xl mb-8 opacity-90">
+                    Enertrendz Solutions is a leading wholesaler and service provider, delivering high-quality, reliable, and efficient compressor systems for diverse industrial needs.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="btn-primary">Get a Quote</a>
+                    <a href="#services" class="btn-secondary">Explore Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="bg-gray-50 section-padding">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-800 mb-12">About Enertrendz Solutions</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="text-lg leading-relaxed mb-6">
+                            Enertrendz Solutions stands at the forefront of the compressor industry, offering a comprehensive range of air compressors, parts, and unparalleled service. With years of expertise, we are dedicated to providing energy-efficient and robust solutions that meet the demanding requirements of various sectors, including manufacturing, automotive, and construction.
+                        </p>
+                        <p class="text-lg leading-relaxed">
+                            Our commitment to excellence ensures that every product we supply and every service we render contributes to the seamless operation and productivity of your business. We pride ourselves on our customer-centric approach, offering tailored solutions and prompt support.
+                        </p>
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="C:\Users\HP\Desktop\entertrendz\picc.png" alt="About Us Image" class="rounded-xl shadow-lg border border-gray-200" height="200" width="400">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-800 mb-12">Our Services</h2>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Compressor Sales & Distribution</h3>
+                        <p class="text-gray-600">
+                            We offer a wide range of new and used compressors from leading brands, ensuring you find the perfect fit for your industrial applications.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Installation & Commissioning</h3>
+                        <p class="text-gray-600">
+                            Our expert technicians provide professional installation and commissioning services, ensuring optimal performance from day one.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Preventive Maintenance</h3>
+                        <p class="text-gray-600">
+                            Regular maintenance plans to extend the lifespan of your compressors, reduce downtime, and ensure peak efficiency.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Repair & Overhaul</h3>
+                        <p class="text-gray-600">
+                            Comprehensive repair services and complete overhauls for all types of compressors, restoring them to optimal working condition.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Genuine Spare Parts</h3>
+                        <p class="text-gray-600">
+                            Access to a vast inventory of genuine spare parts, ensuring compatibility and reliability for your compressor systems.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Energy Audits & Optimization</h3>
+                        <p class="text-gray-600">
+                            We help you identify opportunities to improve energy efficiency in your compressed air system, leading to significant cost savings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section-padding bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-800 mb-12">Our Products</h2>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card text-center">
+                        <img src="https://placehold.co/300x200/dbeafe/1e3a8a?text=Rotary+Screw" alt="Rotary Screw Compressor" class="rounded-lg mb-4 mx-auto">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Rotary Screw Compressors</h3>
+                        <p class="text-gray-600">High-efficiency, continuous-duty compressors for demanding industrial applications.</p>
+                    </div>
+                    <div class="card text-center">
+                        <img src="https://placehold.co/300x200/dbeafe/1e3a8a?text=Piston" alt="Piston Compressor" class="rounded-lg mb-4 mx-auto">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Piston Compressors</h3>
+                        <p class="text-gray-600">Reliable and versatile compressors suitable for various small to medium-scale needs.</p>
+                    </div>
+                    <div class="card text-center">
+                        <img src="https://placehold.co/300x200/dbeafe/1e3a8a?text=Oil-Free" alt="Oil-Free Compressor" class="rounded-lg mb-4 mx-auto">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Oil-Free Compressors</h3>
+                        <p class="text-gray-600">For applications requiring 100% oil-free air, such as food & beverage, medical, and pharmaceutical.</p>
+                    </div>
+                    <div class="card text-center">
+                        <img src="https://placehold.co/300x200/dbeafe/1e3a8a?text=Air+Dryers" alt="Air Dryers" class="rounded-lg mb-4 mx-auto">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Air Dryers & Filters</h3>
+                        <p class="text-gray-600">Ensure clean, dry air with our range of refrigerated, desiccant dryers and inline filters.</p>
+                    </div>
+                    <div class="card text-center">
+                        <img src="https://placehold.co/300x200/dbeafe/1e3a8a?text=Receivers" alt="Air Receivers" class="rounded-lg mb-4 mx-auto">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Air Receivers</h3>
+                        <p class="text-gray-600">High-quality air receivers for efficient storage and stable supply of compressed air.</p>
+                    </div>
+                    <div class="card text-center">
+                        <img src="https://placehold.co/300x200/dbeafe/1e3a8a?text=Parts" alt="Spare Parts" class="rounded-lg mb-4 mx-auto">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Genuine Spare Parts</h3>
+                        <p class="text-gray-600">Authentic spare parts for all major compressor brands to ensure longevity and performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="gradient-bg text-white text-center section-padding">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-6">Ready to Optimize Your Compressed Air System?</h2>
+                <p class="text-lg sm:text-xl mb-8 opacity-90">
+                    Contact Enertrendz Solutions today for a consultation or to request a service.
+                </p>
+                <a href="#contact" class="btn-secondary !bg-white !text-blue-600 hover:!bg-gray-100">Contact Our Experts</a>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="section-padding bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-800 mb-12">Get in Touch</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div class="card p-8">
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-6">Send Us a Message</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 text-sm font-medium mb-1">Your Name</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="John Doe" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 text-sm font-medium mb-1">Your Email</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="john.doe@example.com" required>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-gray-700 text-sm font-medium mb-1">Subject</label>
+                                <input type="text" id="subject" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Inquiry about services" required>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 text-sm font-medium mb-1">Your Message</label>
+                                <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Tell us about your needs..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-full">Send Message</button>
+                            <div id="form-message" class="mt-4 text-center text-sm font-medium hidden"></div>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="card p-8 bg-blue-50">
+                        <h3 class="text-2xl font-semibold text-blue-700 mb-6">Contact Information</h3>
+                        <div class="space-y-4 text-gray-700">
+                            <p class="flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-blue-600" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path></svg>
+                                <strong>Enertrendz Solutions</strong>
+                            </p>
+                            <p class="flex items-start">
+                                <svg class="w-5 h-5 mr-3 text-blue-600 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                172/5A,L-1, Megh-Sparsh", Mahalaxmi Park, Pachgaon, Karaveer, Kolhapur, Maharashtra 416013
+                            <p class="flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-blue-600" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.774a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                                Phone: <a href="tel:+911234567890" class="text-blue-600 hover:underline">+91 12345 67890</a>
+                            </p>
+                            <p class="flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-blue-600" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                                Email: <a href="mailto:info@enertrendz.com" class="text-blue-600 hover:underline">info@enertrendz.com</a>
+                            </p>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="text-lg font-semibold text-blue-700 mb-3">Business Hours:</h4>
+                            <p class="text-gray-700">Monday - Friday: 08:00 AM - 05:00 PM</p>
+                            <p class="text-gray-700">Saturday & Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 Enertrendz Solutions. All rights reserved.</p>
+            <div class="mt-2 space-x-4">
+                <a href="#" class="hover:underline">Privacy Policy</a>
+                <a href="#" class="hover:underline">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition duration-300 ease-in-out hidden">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                // Close mobile menu if open
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+                // Update active link class
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+
+        // Update active nav link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 80; // Adjust for fixed header height
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.href.includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Back to Top Button functionality
+        const backToTopButton = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) { // Show button after scrolling 300px
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Contact Form Submission (Client-side only)
+        const contactForm = document.getElementById('contact-form');
+        const formMessage = document.getElementById('form-message');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent actual form submission
+
+            // Simulate form submission
+            formMessage.classList.remove('hidden', 'text-green-600', 'text-red-600');
+            formMessage.classList.add('text-gray-700');
+            formMessage.textContent = 'Sending your message...';
+
+            setTimeout(() => {
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const subject = document.getElementById('subject').value;
+                const message = document.getElementById('message').value;
+
+                console.log('Form Submitted:');
+                console.log('Name:', name);
+                console.log('Email:', email);
+                console.log('Subject:', subject);
+                console.log('Message:', message);
+
+                // Display success message
+                formMessage.classList.remove('text-gray-700');
+                formMessage.classList.add('text-green-600');
+                formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+                contactForm.reset(); // Clear the form
+
+                // Hide message after a few seconds
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                }, 5000);
+
+            }, 1500); // Simulate network delay
+        });
+    </script>
+</body>
+</html>
